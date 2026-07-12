@@ -1,0 +1,142 @@
+[{
+  "_id": {
+    "$oid": "6a52b655fe7c3b19456e2232"
+  },
+  "titulo": "Estudiar para el examen",
+  "descripcion": "Repasar todo el temario",
+  "estado": "completada",
+  "prioridad": "alta",
+  "usuario": {
+    "$oid": "6a516c1fb8e214fab3560eab"
+  },
+  "createdAt": {
+    "$date": "2026-07-11T21:32:05.371Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-11T21:34:13.234Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a52b794fe7c3b19456e2233"
+  },
+  "titulo": "Ejercicio",
+  "descripcion": "2 Horas de ejercicio",
+  "estado": "pendiente",
+  "prioridad": "media",
+  "usuario": {
+    "$oid": "6a52b34afe7c3b19456e2231"
+  },
+  "createdAt": {
+    "$date": "2026-07-11T21:37:24.766Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-11T21:37:24.766Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a5311cdac3f518cde62ccd1"
+  },
+  "titulo": "Ejercicio",
+  "descripcion": "Pecho, Triceps, Hombros",
+  "estado": "en progreso",
+  "prioridad": "media",
+  "fechaLimite": null,
+  "usuario": {
+    "$oid": "6a531047ac3f518cde62ccd0"
+  },
+  "createdAt": {
+    "$date": "2026-07-12T04:02:21.744Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T04:02:46.893Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a531253ac3f518cde62ccd2"
+  },
+  "titulo": "Desarrollo Web",
+  "descripcion": "Presentar el proyecto al Ing",
+  "estado": "en progreso",
+  "prioridad": "alta",
+  "fechaLimite": {
+    "$date": "2026-08-13T00:00:00.000Z"
+  },
+  "usuario": {
+    "$oid": "6a531047ac3f518cde62ccd0"
+  },
+  "createdAt": {
+    "$date": "2026-07-12T04:04:35.784Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T04:04:35.784Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a53b2ee55e803f900a5bb23"
+  },
+  "titulo": "Tarea",
+  "descripcion": "Realizar la entrega de Tarea de la carrera de Desarrollo Web",
+  "estado": "pendiente",
+  "prioridad": "alta",
+  "fechaLimite": {
+    "$date": "2026-08-13T00:00:00.000Z"
+  },
+  "usuario": {
+    "$oid": "6a53b0f955e803f900a5bb22"
+  },
+  "createdAt": {
+    "$date": "2026-07-12T15:29:50.039Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:29:50.039Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a53b5b555e803f900a5bb26"
+  },
+  "titulo": "Ejercicio",
+  "descripcion": "Piernas",
+  "estado": "pendiente",
+  "prioridad": "media",
+  "fechaLimite": null,
+  "usuario": {
+    "$oid": "6a53b0f955e803f900a5bb22"
+  },
+  "createdAt": {
+    "$date": "2026-07-12T15:41:41.029Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:41:41.029Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a53b5d855e803f900a5bb27"
+  },
+  "titulo": "Ejercicios de Pecho",
+  "descripcion": "Ejercicios el dia de pecho",
+  "estado": "completada",
+  "prioridad": "alta",
+  "fechaLimite": null,
+  "usuario": {
+    "$oid": "6a53b0f955e803f900a5bb22"
+  },
+  "createdAt": {
+    "$date": "2026-07-12T15:42:16.205Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:42:16.205Z"
+  },
+  "__v": 0
+}]

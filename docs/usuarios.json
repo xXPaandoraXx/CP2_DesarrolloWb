@@ -1,0 +1,75 @@
+[{
+  "_id": {
+    "$oid": "6a516c1fb8e214fab3560eab"
+  },
+  "nombre": "Juan Perez",
+  "email": "juan@test.com",
+  "password": "$2b$10$/1dHx0AvkfRgPPNjkHVi7OOPW97PXRLEp82ioIq1OwbpuAGt/n8pS",
+  "createdAt": {
+    "$date": "2026-07-10T22:03:11.237Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-10T22:03:11.237Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a52b34afe7c3b19456e2231"
+  },
+  "nombre": "Matkol",
+  "email": "matkol@test.com",
+  "password": "$2b$10$Da9HW3qcahdSKvZJ/XymHub3ZSh5FT49bveXuFD7tpa19DhEMpv8i",
+  "createdAt": {
+    "$date": "2026-07-11T21:19:06.780Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-11T21:19:06.780Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a531047ac3f518cde62ccd0"
+  },
+  "nombre": "Matkol M",
+  "email": "mmurillod@gmail.com",
+  "password": "$2b$10$FMBZI7lZgRz/LnYIg77./eoHkGinA/v5c0zoyY2n4qcXf1YEisyV6",
+  "createdAt": {
+    "$date": "2026-07-12T03:55:51.145Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T03:55:51.145Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a531682ac3f518cde62ccd3"
+  },
+  "nombre": "Melany R",
+  "email": "mely@gmail.com",
+  "password": "$2b$10$cPVxCyJMt8jrE/roWRxlh.02GAk4/fAfPdS/GTTgbiGVdAHZYqX9m",
+  "createdAt": {
+    "$date": "2026-07-12T04:22:26.468Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T04:22:26.468Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a53b0f955e803f900a5bb22"
+  },
+  "nombre": "TK",
+  "email": "tk@gmail.com",
+  "password": "$2b$10$TdumkecNENgtNO3xbZdfCugDufdcOSiIJb/JDMDJ1pu0xP1bXgAtW",
+  "createdAt": {
+    "$date": "2026-07-12T15:21:29.550Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:21:29.550Z"
+  },
+  "__v": 0
+}]
