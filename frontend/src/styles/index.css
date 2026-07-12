@@ -1,0 +1,119 @@
+/* ============================================================
+   BITÁCORA — sistema de diseño
+   Concepto: panel de despacho / cuaderno de bitácora.
+   Cada tarea es una "entrada de registro" numerada, con un
+   lomo de color que indica su estado y un sello de prioridad.
+   ============================================================ */
+
+:root {
+  /* Color */
+  --ink-900: #0c141c;
+  --ink-800: #101922;
+  --ink-700: #17222c;
+  --ink-600: #202e3a;
+  --ink-500: #2c3d4c;
+  --line: #33455470;
+
+  --paper: #ede7d9;
+  --paper-dim: #d9d2bf;
+
+  --amber: #f2a93c;
+  --amber-dim: #a9781f;
+  --teal: #3fb8af;
+  --moss: #7fb069;
+  --rust: #d1495b;
+
+  --text-hi: #f4f1e8;
+  --text-mid: #b7c1c9;
+  --text-low: #7c8993;
+
+  /* Type */
+  --font-display: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", "Courier New", monospace;
+
+  /* Layout */
+  --radius-s: 4px;
+  --radius-m: 8px;
+  --rail-w: 84px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--ink-800);
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 48px 48px;
+  color: var(--text-hi);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  font-family: var(--font-body);
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+/* Scrollbar, sutil */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--ink-500);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}

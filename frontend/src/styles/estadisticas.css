@@ -1,0 +1,193 @@
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.stats__tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 14px;
+}
+
+.stat-card {
+  background: var(--ink-700);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stat-card__etiqueta {
+  color: var(--text-low);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.stat-card__valor {
+  font-family: var(--font-display);
+  font-size: 28px;
+  color: var(--text-hi);
+}
+
+.stats__paneles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.panel {
+  background: var(--ink-700);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  padding: 20px 22px;
+}
+
+.panel--ancho {
+  grid-column: 1 / -1;
+}
+
+.panel__titulo {
+  font-size: 13px;
+  color: var(--text-mid);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 16px;
+}
+
+.panel__titulo--espaciado {
+  margin-top: 24px;
+}
+
+.panel__dona {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.dona__total {
+  fill: var(--text-hi);
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.dona__leyenda {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dona__leyenda li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-mid);
+}
+
+.dona__punto {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dona__cifra {
+  margin-left: auto;
+  color: var(--text-hi);
+}
+
+.barras {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.barra {
+  display: grid;
+  grid-template-columns: 60px 1fr 24px;
+  align-items: center;
+  gap: 10px;
+}
+
+.barra__etiqueta {
+  color: var(--text-mid);
+  font-size: 12px;
+}
+
+.barra__pista {
+  height: 10px;
+  background: var(--ink-600);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.barra__relleno {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.barra__cifra {
+  color: var(--text-hi);
+  text-align: right;
+  font-size: 12px;
+}
+
+.progreso {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.progreso__pista {
+  flex: 1;
+  height: 10px;
+  background: var(--ink-600);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progreso__relleno {
+  height: 100%;
+  background: var(--moss);
+  border-radius: 999px;
+}
+
+.vencidas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vencidas__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  background: var(--ink-600);
+  border-radius: var(--radius-s);
+  flex-wrap: wrap;
+}
+
+.vencidas__titulo {
+  color: var(--text-hi);
+  flex: 1;
+}
+
+.vencidas__fecha {
+  color: var(--rust);
+  font-size: 12px;
+}
+
+.panel__vacio {
+  color: var(--text-low);
+}

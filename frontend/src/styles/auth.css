@@ -1,0 +1,239 @@
+.auth-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+@media (max-width: 860px) {
+  .auth-shell {
+    grid-template-columns: 1fr;
+  }
+}
+
+.auth-brand {
+  background: var(--ink-900);
+  border-right: 1px solid var(--line);
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-brand::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 85% 15%, #f2a93c14 0%, transparent 45%),
+    radial-gradient(circle at 10% 90%, #3fb8af14 0%, transparent 40%);
+  pointer-events: none;
+}
+
+@media (max-width: 860px) {
+  .auth-brand {
+    padding: 32px;
+  }
+  .auth-brand__log {
+    display: none;
+  }
+}
+
+.auth-brand__mark {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  color: var(--text-mid);
+  z-index: 1;
+}
+
+.auth-brand__bar {
+  width: 22px;
+  height: 4px;
+  background: var(--amber);
+  border-radius: 2px;
+}
+
+.auth-brand__body {
+  z-index: 1;
+  max-width: 420px;
+}
+
+.auth-brand__eyebrow {
+  color: var(--amber);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  margin-bottom: 18px;
+}
+
+.auth-brand__title {
+  font-size: clamp(32px, 4.2vw, 46px);
+  line-height: 1.08;
+  color: var(--text-hi);
+  margin-bottom: 20px;
+}
+
+.auth-brand__copy {
+  color: var(--text-mid);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.auth-brand__log {
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text-low);
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+
+.auth-panel {
+  background: var(--ink-800);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+  background: var(--paper);
+  color: var(--ink-900);
+  border-radius: var(--radius-m);
+  padding: 40px 36px;
+  box-shadow: 0 24px 60px -20px #00000070;
+}
+
+.auth-card__eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: var(--amber-dim);
+  margin-bottom: 10px;
+}
+
+.auth-card__title {
+  font-size: 26px;
+  margin-bottom: 6px;
+  color: var(--ink-900);
+}
+
+.auth-card__subtitulo {
+  color: #4c5763;
+  font-size: 14px;
+  margin-bottom: 26px;
+}
+
+.campo {
+  margin-bottom: 18px;
+}
+
+.campo label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #4c5763;
+  margin-bottom: 6px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  width: 100%;
+  padding: 11px 12px;
+  background: #ffffff;
+  border: 1.5px solid #cfc7b0;
+  border-radius: var(--radius-s);
+  font-size: 14px;
+  color: var(--ink-900);
+  transition: border-color 0.15s ease;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+  border-color: var(--amber);
+  outline: none;
+}
+
+.campo textarea {
+  resize: vertical;
+  min-height: 72px;
+}
+
+.boton {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: var(--radius-s);
+  border: none;
+  background: var(--ink-900);
+  color: var(--paper);
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  transition: transform 0.12s ease, background 0.15s ease;
+}
+
+.boton:hover:not(:disabled) {
+  background: var(--ink-700);
+}
+
+.boton:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.boton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.boton--amber {
+  background: var(--amber);
+  color: var(--ink-900);
+}
+
+.boton--amber:hover:not(:disabled) {
+  background: #e0982f;
+}
+
+.auth-card__pie {
+  margin-top: 20px;
+  font-size: 13px;
+  text-align: center;
+  color: #4c5763;
+}
+
+.auth-card__pie a {
+  color: var(--ink-900);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.error-msg {
+  background: #d1495b17;
+  border: 1px solid #d1495b55;
+  color: #a12f3e;
+  padding: 10px 12px;
+  border-radius: var(--radius-s);
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.pantalla-carga {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-mid);
+  letter-spacing: 0.1em;
+  font-size: 13px;
+}
